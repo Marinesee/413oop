@@ -1,6 +1,3 @@
 ﻿#include <iostream>
-
-int main()
-{
-	std::cout << "Helo";
-}
+#include <string>
+#include <vector>
